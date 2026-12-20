@@ -21,6 +21,7 @@
   <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-ML-F7931E?logo=scikitlearn&logoColor=white">
   <img alt="Durée" src="https://img.shields.io/badge/dur%C3%A9e-3%20h-c8102e">
   <img alt="Langue" src="https://img.shields.io/badge/langue-fran%C3%A7ais-555555">
+  <a href="LICENSE"><img alt="Licence MIT" src="https://img.shields.io/badge/licence-MIT-2e7d32"></a>
 </p>
 
 ---
@@ -39,6 +40,7 @@
 - [Objectifs d'apprentissage](#objectifs-dapprentissage)
 - [Références](#références)
 - [Citer cet atelier](#citer-cet-atelier)
+- [Licence](#licence)
 
 ---
 
@@ -161,6 +163,7 @@ Le modèle SPO+ a la **pire** erreur de prédiction et le **meilleur** regret : 
 ```text
 .
 ├── README.md
+├── LICENSE                              # licence MIT
 ├── tors.jpeg                            # logo de la TORS
 ├── slides/
 │   └── workshop_ictors26.pdf            # les slides de l'atelier (49 slides)
@@ -286,6 +289,17 @@ $$
   year         = {2026}
 }
 ```
+
+## Licence
+
+Les notebooks, le module `knapsack.py`, les données et les slides de cet atelier sont distribués sous **licence MIT** : vous pouvez les utiliser, les modifier et les redistribuer librement, y compris pour vos propres cours, à condition de conserver la mention de copyright et le texte de la licence. Voir le fichier [`LICENSE`](LICENSE).
+
+© 2026 Bassem Ben Hamed
+
+Ne sont **pas** couverts par cette licence :
+
+- le **logo de la TORS** (`tors.jpeg`), propriété de la Tunisian Operational Research Society ;
+- les **articles cités**, qui restent la propriété de leurs auteurs et de leurs éditeurs.
 
 ---
 

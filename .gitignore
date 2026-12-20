@@ -1,0 +1,12 @@
+# Fichiers système macOS (Finder)
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environnement virtuel créé par « python -m venv .venv » (voir README)
+.venv/
